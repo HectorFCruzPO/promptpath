@@ -10,9 +10,9 @@ Useful prompts get scattered across documents and chat histories. People need mo
 
 ## Features
 
-- **29 prompts** grouped into **seven categories** with clear purposes.
+- **39 prompts** grouped into **seven categories** with clear purposes.
 - Task search with keyword matching and related terms; category browsing.
-- **Four guided workflows** for delivery, research, data analysis, and meeting follow-up.
+- **Five guided workflows** for delivery, research, data analysis, meeting follow-up, and the AI Lifecycle.
 - Copy prompt wording with optional core instructions, research rules, or read-only safeguards.
 - Direct links to prompts and workflows that preserve the GitHub Pages repository path.
 - New prompt and edit proposals with a required reason.
@@ -20,6 +20,10 @@ Useful prompts get scattered across documents and chat histories. People need mo
 - Keyboard access, modal focus handling, and responsive layouts.
 
 Search uses deterministic keyword and synonym matching, not semantic vectors or an LLM. The templates are generalized; company policies, customer records, credentials, and confidential project examples are excluded.
+
+## AI Lifecycle
+
+Open Workflows → AI Lifecycle. Start with P30 (Rapid Start) for a single end-to-end draft, or use P31–P39 to refine discovery, PRD, prototype, technical design, stories, QA, measurement, stakeholder review and change impact in the same AI conversation. Use approved or synthetic data and review assumptions before acting. These prompts have generic product instructions rather than the legacy domain-specific core.
 
 ## Run locally
 

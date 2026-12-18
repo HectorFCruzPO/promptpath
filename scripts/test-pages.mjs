@@ -30,6 +30,6 @@ assert.ok(html.includes('./assets/'));
 assert.ok(!html.includes('src="/assets/'));
 const bundle=fs.readdirSync('pages-dist/assets').filter(x=>x.endsWith('.js')).map(x=>fs.readFileSync('pages-dist/assets/'+x,'utf8')).join('\n');
 assert.ok(!bundle.includes('/api/contributions'));
-for(const id of ['P01','P29'])assert.ok(bundle.includes(id));
+for(const id of ['P01','P29','P30','P39','ai-lifecycle','AI Lifecycle'])assert.ok(bundle.includes(id));
 assert.ok(bundle.includes('Read-only'));
 console.log('PASS: issue drafts retain wording/reason, long Unicode drafts use copy/paste, shared links retain the repository path, and the production bundle has no hosted API dependency.');
