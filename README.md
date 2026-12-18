@@ -10,7 +10,7 @@ Useful prompts get scattered across documents and chat histories. People need mo
 
 ## Features
 
-- **39 prompts** grouped into **seven categories** with clear purposes.
+- **44 prompts** grouped into **seven categories** with clear purposes.
 - Task search with keyword matching and related terms; category browsing.
 - **Five guided workflows** for delivery, research, data analysis, meeting follow-up, and the AI Lifecycle.
 - Copy prompt wording with optional core instructions, research rules, or read-only safeguards.
@@ -23,7 +23,7 @@ Search uses deterministic keyword and synonym matching, not semantic vectors or 
 
 ## AI Lifecycle
 
-Open Workflows → AI Lifecycle. Start with P30 (Rapid Start) for a single end-to-end draft, or use P31–P39 to refine discovery, PRD, prototype, technical design, stories, QA, measurement, stakeholder review and change impact in the same AI conversation. Use approved or synthetic data and review assumptions before acting. These prompts have generic product instructions rather than the legacy domain-specific core.
+Open Workflows → AI Lifecycle. Start with P30 (Rapid Start) for a time-boxed product package, or P31 for a guided kickoff. Check authorized data before design (P41), approve and target prototype changes (P33/P40), map the data contract (P34), decompose and validate stories (P35/P36), optionally hand off to code with an explicit local review stop (P42), review QA feedback (P44), and measure/release (P37/P38). P39 handles changes; P43 resumes from any approved checkpoint. All 15 prompts use generic lifecycle instructions; only approved read-only sources or labeled synthetic data should be used. Explicit approval is required before external changes.
 
 ## Run locally
 
